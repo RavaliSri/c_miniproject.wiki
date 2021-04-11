@@ -1,0 +1,1 @@
+![Swot](C:\Users\new\Downloads)
